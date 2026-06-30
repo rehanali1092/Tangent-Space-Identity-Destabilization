@@ -309,7 +309,8 @@ Aspiring AI and Computer Vision Engineer
 
 **Rehan Ali**
 
-Computer Science Undergraduate at Namal University Mianwali  
+Computer Science Undergraduate at Namal University Mianwali 
+Aspiring DevOps and ML Engineer
 
 <div>
   <a href="http://www.linkedin.com/in/rehan-ali-8a3799343">
